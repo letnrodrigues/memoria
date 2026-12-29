@@ -1,0 +1,101 @@
+################
+CREDITS
+################
+
+
+################
+GAME DEVELOPMENT
+################
+
+Programmer:
+   Letícia Rodrigues
+
+Assets:
+   Letícia Rodrigues
+
+################
+CARDS ARTWORK
+################
+
+Artist:
+    Laís Rodrigues
+
+Contact:
+    https://marim.artstation.com/
+
+License:
+    Licensed for me and me only for non-commercial purposes. All rights reserved.
+
+################
+MUSIC
+################
+Title:
+    First Light Particles – CC0 Atmospheric Piano/Ambient Track
+
+Author:
+    Yoiyami
+
+URL:
+    https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track
+
+License(s):
+    * CC0 ( http://creativecommons.org/publicdomain/zero/1.0/legalcode )
+
+Copyright/Attribution Notice:
+    License: CC0 1.0 Universal (Public Domain)
+You may use this track in:
+	•	commercial and non-commercial games
+	•	videos, streams, and trailers
+	•	mods, demos, prototyping
+	•	standalone soundtracks
+	•	any derivative works
+
+No attribution is required, but you may credit:
+
+Music by Yoiyami (CC0)
+
+File(s):
+    * first_light_particles.wav
+
+----------------------------------------
+
+Title:
+    Starfield Romance – CC0 Ambient / Emotional Space Theme Yoiyami Blue Series – No.3
+
+Author:
+    Yoiyami
+
+URL:
+    https://opengameart.org/content/starfield-romance-%E2%80%93-cc0-ambient-emotional-space-theme-yoiyami-blue-series-%E2%80%93-no3
+
+License(s):
+    * CC0 ( http://creativecommons.org/publicdomain/zero/1.0/legalcode )
+
+Copyright/Attribution Notice:
+    License: CC0 1.0 Universal (Public Domain)
+No credit is required, but if you want to attribute:
+
+Music by Yoiyami (CC0)
+
+File(s):
+    * starfield_romance1.wav
+
+
+################
+SFX
+################
+
+Title:
+    ShuffleAndCardFlip1.wav
+
+Author:
+    hartleysaurus
+
+URL:
+    https://freesound.org/people/hartleysaurus/sounds/507214/
+
+License(s):
+    * CC0 ( http://creativecommons.org/publicdomain/zero/1.0/legalcode )
+
+Copyright/Attribution Notice:
+    License: CC0 1.0 Universal (Public Domain)

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6300088977056647154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1205523787292569809}
+  - component: {fileID: 8168801645181718366}
+  m_Layer: 0
+  m_Name: GameplayManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1205523787292569809
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6300088977056647154}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8168801645181718366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6300088977056647154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a80c150708fc9a24abf80a27d78529c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  GameplaySceneName: Gameplay
+  cardPrefab: {fileID: 140011482492862227, guid: b265d9368e3610949852173128a977a4, type: 3}
+  images:
+  - {fileID: 2456420506004339490, guid: 76157d98810e3cd4d864c84b660141db, type: 3}
+  - {fileID: 176944371280072784, guid: c4651d8f2b0918b4f9a78387bc657a75, type: 3}
+  - {fileID: 7940116223796843325, guid: fee470be63c0a1b4f948353a0f2e4e5a, type: 3}
+  - {fileID: -830568425638161073, guid: 6ae63cea9b80aa647afec14d3f468e5a, type: 3}
+  - {fileID: 6783365745730511025, guid: 75060db4175a6f94db9daf4447f9da87, type: 3}
+  - {fileID: 5731037882665566855, guid: 1b081c4d7af7eab4ab9c70551b66efee, type: 3}
+  Cards: []
